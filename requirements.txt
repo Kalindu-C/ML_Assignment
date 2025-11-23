@@ -7,3 +7,4 @@ prophet
 shap 
 matplotlib 
 seaborn
+ipykernel
