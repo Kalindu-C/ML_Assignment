@@ -1,0 +1,21 @@
+* Why LightGBM - I chose LightGBM because it efficiently captures non-linear
+relationships in load data and, when combined with lag features, provides 
+robust forecasting without the computational cost of deep learning.
+
+* first i imported neccesary libraries
+
+* than impor the dataset
+* than i'm trying to fammilier littel bit with dataset
+* here you can see there is no missing values in this dataset
+* for the sake of simplicity i'm goign to analyze
+dataset from 2024-01-01 to 2025-05-31 and the original
+dataset contain with time stamp for every 15 minutes. but
+for my analysis i aggregated those data and take each
+houry datt
+
+* than i finally had arround 12000 data points
+
+* and than what i did was the original dataset contain
+season column
+
+link - https://www.kaggle.com/datasets/isuranga/load-forecasting-dataset
